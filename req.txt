@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scikit-learn
+cryptography
+faker
+presidio-analyzer
+presidio-anonymizer
+azure-storage-blob
+azure-identity
+python-dotenv
+openpyxl

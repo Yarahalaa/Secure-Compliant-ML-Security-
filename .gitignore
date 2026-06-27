@@ -1,0 +1,10 @@
+data/
+test_transaction.csv
+test_identity.csv
+sample_submission.csv
+secret.key
+.env/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
